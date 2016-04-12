@@ -4,6 +4,10 @@
 
 ##Antecedentes, implementación y parámetros de configuración
 
+La clase GlyphStar se basa en la clase **VisualStruct**, la cual es la que emplea la base 
+
+
+
 ![enter image description here](http://fotos.subefotos.com/e6248847b6c03f50935c0eff24dcfb45o.png)
 
 
