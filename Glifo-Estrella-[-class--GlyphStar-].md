@@ -10,7 +10,7 @@
 
  - Ventana con un máximo de 8 glifos.
  - Cada glifo posee un área y un color definido.
- - No existe un máximo para la cantidad de rayos por glifo. 
+ - No existe un máximo para la cantidad de rayos por glifo. Entre menos rayos se le agreguen, mejor se logran apreciar las etiquetas por rayo.
  
 
 
