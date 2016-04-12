@@ -4,7 +4,7 @@ El glifo en forma de estrella, crea para cada ítem de datos, N rayos que se dis
 **Referencia Bibliográfica**
 
 
-
+[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/53678711c84eff3a759eaaddae44f9a4)
 
 
 
