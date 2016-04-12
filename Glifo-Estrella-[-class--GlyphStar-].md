@@ -9,7 +9,8 @@
 **Implementación**: Se crea la clase **GlyphStar**. Como características se mencionan:
 
  - Ventana con un máximo de 8 glifos.
- -  
+ - Cada glifo posee un área y un color definido.
+ - No existe un máximo para la cantidad de rayos por glifo. 
  
 
 
