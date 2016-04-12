@@ -11,7 +11,9 @@
  - Ventana con un máximo de 8 glifos.
  - Cada glifo posee un área y un color definido.
  - No existe un máximo para la cantidad de rayos por glifo. Entre menos rayos se le agreguen, mejor se logran apreciar las etiquetas por rayo.
- 
+ - Un rayo representa una característica de un objeto o instancia. La proporción de cada rayo se calcula individualmente. El valor máximo de cada rayo representado por el objeto que posee mayor valor en dicha característica. 
+
+**Parámetros de configuración**
 
 
 
