@@ -4,7 +4,13 @@
 
 ##Antecedentes, implementación y parámetros de configuración
 
-La clase GlyphStar se basa en la clase **VisualStruct**, la cual es la que emplea la base 
+**Antecedentes**: La clase GlyphStar se basa en la clase **VisualStruct**, la cual es la que se emplea como base para generar las formas, por ejemplo, círculos, líneas, etiquetas, entre otros.
+
+**Implementación**: Se crea la clase **GlyphStar**. Como características se mencionan:
+
+ - Ventana con un máximo de 8 glifos.
+ -  
+ 
 
 
 
