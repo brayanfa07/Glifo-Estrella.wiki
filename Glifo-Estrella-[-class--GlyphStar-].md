@@ -6,9 +6,9 @@
 **Referencia Bibliográfica**
 
 
-[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/53678711c84eff3a759eaaddae44f9a4)
+[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/1e477984524d61298aa7f3d94d2784d9)
 
-[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/53678711c84eff3a759eaaddae44f9a4/)
+[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/1e477984524d61298aa7f3d94d2784d9/)
 
 
 
