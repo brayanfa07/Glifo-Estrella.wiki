@@ -18,11 +18,11 @@
 Para ejecutar la aplicación, es necesario cambiar las líneas de código, tal y como aparece en la imagen.
 Es decir, para ejecutar el ejemplo 1, hay que cambiar las líneas donde aparece
 
-    `rayos = rayos[inserte número]
+    rayos = rayos[inserte número]
 
     estrellas = estrellas[inserte número]
 
-    valores = valores[inserte número]`
+    valores = valores[inserte número]
 
 ![enter image description here](http://fotos.subefotos.com/e6248847b6c03f50935c0eff24dcfb45o.png)
 
