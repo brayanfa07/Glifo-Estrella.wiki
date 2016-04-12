@@ -16,7 +16,7 @@
 **Parámetros de configuración**
 
 Para ejecutar la aplicación, es necesario cambiar las líneas de código, tal y como aparece en la imagen.
-Es decir, para ejecutar el ejemplo 1, hay que cambiar las líneas donde aparece
+Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las líneas donde aparece
 
     rayos = rayos[inserte número]
 
