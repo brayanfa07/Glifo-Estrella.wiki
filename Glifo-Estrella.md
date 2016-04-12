@@ -1,5 +1,4 @@
-Glifo Estrella
-=======
+# Glifo Estrella
 El glifo en forma de estrella, crea para cada ítem de datos, N rayos
 que se distribuyen en igual ángulo de separación desde el centro de la
 gráfica. El largo de cada rayo es determinado por el valor del dato para
